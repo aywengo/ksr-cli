@@ -42,10 +42,10 @@ ksr --version
 
 ```bash
 # Download the latest .deb package
-wget https://github.com/aywengo/ksr-cli/releases/latest/download/ksr-cli_0.2.1_amd64.deb
+wget https://github.com/aywengo/ksr-cli/releases/latest/download/ksr-cli_1.0.0_amd64.deb
 
 # Install the package
-sudo dpkg -i ksr-cli_0.2.1_amd64.deb
+sudo dpkg -i ksr-cli_1.0.0_amd64.deb
 
 # Verify installation
 ksr-cli --version
