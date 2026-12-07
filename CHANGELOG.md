@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- Bump github.com/jedib0t/go-pretty/v6 from v6.7.9 to v6.9.4.
+- Bump golang.org/x/text from v0.35.0 to v0.44.0. The go directive is 1.26.0 because that release requires Go 1.26.0.
+- Bump actions/setup-go from v6 to v7 in the release workflow and take the Go version from go.mod instead of pinning Go 1.21.
+
 ## [0.2.x] - 2025-06-17
 
 ### Added
@@ -69,5 +76,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Automated CI/CD with GitHub Actions
 
 
-[Unreleased]: https://github.com/aywengo/ksr-cli/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/aywengo/ksr-cli/compare/v0.2.3...HEAD
 [0.1.0]: https://github.com/aywengo/ksr-cli/releases/tag/v0.1.0
