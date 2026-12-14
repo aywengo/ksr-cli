@@ -3,7 +3,7 @@ module github.com/aywengo/ksr-cli
 go 1.26.0
 
 require (
-	github.com/jedib0t/go-pretty/v6 v6.9.4
+	github.com/jedib0t/go-pretty/v6 v6.9.6
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	golang.org/x/text v0.44.0
